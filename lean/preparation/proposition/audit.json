@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The positive-root convention rules out the negative root. The one-dimensional case is included and remains meaningful.",
+      "clause": "source-claim",
+      "conclusion": "A proof gives the dimension-uniform avoidance statement, and a refutation settles its negation for the prescribed fixed ratio.",
+      "definitions": "The blue spacing is the positive square root of two fifteenths. The red progression uses the same unit-triple definition as Theorem 1.3.",
+      "dependencies": "Mathlib Real.sqrt supplies the unique nonnegative root, and EuclideanSpace expresses the actual progression geometry.",
+      "hypotheses": "Both required norms are strictly positive, and the blue length is exactly twenty-one. No restriction to spherical colorings is imposed.",
+      "nonvacuity": "A real vector with that single positive coordinate has the required blue-direction norm in dimension one.",
+      "quantifiers": "Every positive dimension must have a coloring, and the exclusion witnesses are required for all base points and steps of the prescribed norms.",
+      "scope_and_credit": "Leung and Yip explicitly leave this case open in Section 3.3. The paper's finite screen gives a search boundary.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "384e07972ee9d23fb58deda2ba1c19c3fe3927b43834bbb97ec9d9caea1e4340",
+  "repository": "lean4human/L4H-20261212-230306-CFA2-EuclideanRamseyExceptionalTwoFifteenths",
+  "reviewer_operation": "site-review-wycDZctA-ihhIODQiIRZZBMqJFqrbkPl9NBCa59Tjv8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 8 lists two fifteenths as one of the four squared spacings still unresolved. Lean uses the positive real square root and quantifies all positive dimensions.",
+  "source_digest": "4be7873bf76e6a47eef17c6169736d8b1f85d6d66a2c2693c28d67b06607409c",
+  "target_id": "proposition"
+}
